@@ -66,3 +66,5 @@ agents/order-resolution/deployment/profiles/*.local.env
 .vscode/
 .idea/
 .DS_Store
+WinterChimes_Affected_Resources_Report.md
+nginx_winterchimes_fixes.md
